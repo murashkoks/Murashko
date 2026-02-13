@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Устройства компьютера</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.menu button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.section {
+    display: none;
+}
+
+.device {
+    margin: 20px 0;
+}
+
+.device img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+button {
+    margin: 15px 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Устройства компьютера</h1>
+
+<div id="menu" class="menu">
+    <button onclick="showSection('input')">Устройства ввода</button>
+    <button onclick="showSection('output')">Устройства вывода</button>
+    <button onclick="showSection('inside')">Устройства внутри системного блока</button>
+</div>
+
+<!-- ВВОД -->
+<div id="input" class="section">
+<h2>Устройства для ввода информации</h2>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Keyboard.jpg">
+<p><b>Клавиатура</b> — устройство для ввода текста и команд.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Computer-mouse.jpg">
+<p><b>Мышь</b> — устройство для управления курсором.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/USB_Microphone.jpg">
+<p><b>Микрофон</b> — устройство для записи звука.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flatbed_scanner.jpg">
+<p><b>Сканер</b> — устройство для ввода изображений и документов.</p>
+</div>
+
+<button onclick="goHome()">Назад</button>
+<button onclick="goHome()">На главную</button>
+</div>
+
+<!-- ВЫВОД -->
+<div id="output" class="section">
+<h2>Устройства для вывода информации</h2>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/HP_LaserJet_1020.jpg">
+<p><b>Принтер</b> — устройство для печати информации на бумаге.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Computer_speakers.jpg">
+<p><b>Колонки</b> — устройство для воспроизведения звука.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/LCD_monitor.jpg">
+<p><b>Монитор</b> — устройство для отображения информации.</p>
+</div>
+
+<button onclick="goHome()">Назад</button>
+<button onclick="goHome()">На главную</button>
+</div>
+
+<!-- ВНУТРИ СИСТЕМНОГО БЛОКА -->
+<div id="inside" class="section">
+<h2>Устройства внутри системного блока</h2>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Hard_drive.jpg">
+<p><b>Винчестер (жёсткий диск)</b> — устройство для хранения данных.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/DDR4_RAM.jpg">
+<p><b>Оперативная память</b> — временное хранение данных во время работы компьютера.</p>
+</div>
+
+<div class="device">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Intel_CPU.jpg">
+<p><b>Процессор</b> — главный элемент компьютера, выполняющий вычисления.</p>
+</div>
+
+<button onclick="goHome()">Назад</button>
+<button onclick="goHome()">На главную</button>
+</div>
+
+<script>
+function showSection(id) {
+    document.getElementById("menu").style.display = "none";
+    document.querySelectorAll(".section").forEach(sec => sec.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+
+function goHome() {
+    document.querySelectorAll(".section").forEach(sec => sec.style.display = "none");
+    document.getElementById("menu").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+	◦	
